@@ -1,0 +1,10 @@
+artifact_location: file:///D:/User/Documents/Data%20Science/Git%26github/MLFlow/mlruns/0/models/m-3a7fe0436ee948b79a3777056a894a0b/artifacts
+creation_timestamp: 1755168756427
+experiment_id: '0'
+last_updated_timestamp: 1755168764902
+model_id: m-3a7fe0436ee948b79a3777056a894a0b
+model_type: null
+name: model
+source_run_id: d05b6e66ee764db99b17de497740b26f
+status: 2
+status_message: null

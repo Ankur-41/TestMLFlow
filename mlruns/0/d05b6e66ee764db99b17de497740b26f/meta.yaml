@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/User/Documents/Data%20Science/Git%26github/MLFlow/mlruns/0/d05b6e66ee764db99b17de497740b26f/artifacts
+end_time: 1755168764912
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d05b6e66ee764db99b17de497740b26f
+run_name: stately-zebra-534
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755168756315
+status: 3
+tags: []
+user_id: PC

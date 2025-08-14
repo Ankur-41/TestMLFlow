@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/User/Documents/Data%20Science/Git%26github/MLFlow/mlruns/0/328a94d6e8ee4723ab643cc56af2a7ac/artifacts
+end_time: 1755170463065
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 328a94d6e8ee4723ab643cc56af2a7ac
+run_name: efficient-stoat-529
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755170457974
+status: 3
+tags: []
+user_id: PC

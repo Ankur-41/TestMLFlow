@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/User/Documents/Data%20Science/Git%26github/MLFlow/mlruns/0/c01cf6667054497abfa0a2679a62f67d/artifacts
+end_time: 1755171170811
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c01cf6667054497abfa0a2679a62f67d
+run_name: nimble-snipe-647
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755171165732
+status: 3
+tags: []
+user_id: PC
